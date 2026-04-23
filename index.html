@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Matcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Student Job Matching System</h1>
+
+<h2>Add Job</h2>
+<input id="jobTitle" placeholder="Job Title">
+<input id="jobSkills" placeholder="Required Skills (comma separated)">
+<button onclick="addJob()">Add Job</button>
+
+<h2>Student Profile</h2>
+<input id="studentName" placeholder="Your Name">
+<input id="studentSkills" placeholder="Your Skills (comma separated)">
+<button onclick="matchJobs()">Find Jobs</button>
+
+<h2>Matched Jobs</h2>
+<ul id="jobList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
